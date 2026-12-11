@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a83ab2761cc7d94595705180911fbf3, type: 3}
+  m_Name: Bass
+  m_EditorClassIdentifier: Assembly-CSharp::FishData
+  fishID: 1
+  fishName: Bass
+  fishDescription: 'This is litterally just a common bass
+
+'
+  fishSprite: {fileID: -8783831275831273915, guid: 8c4ec0442e736074b870253cfa9088f5, type: 3}
+  shinyFishSprite: {fileID: -3916552501826473795, guid: 8fd5d0bd79c7c1445b2ca05bcbb4a598, type: 3}
+  fishRarity: 0
+  fishMaxWeight: 2.5
+  fishMinWeight: 1.5
+  fishMaxLength: 0.3
+  fishMinLength: 0.8
+  baseValue: 0
+  catchDifficulty: 1
+  swimmingSpeed: 1
+  stamina: 1
+  spawnRate: 1

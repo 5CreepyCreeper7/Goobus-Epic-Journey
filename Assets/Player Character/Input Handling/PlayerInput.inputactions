@@ -1,4 +1,5 @@
 {
+    "version": 1,
     "name": "PlayerInput",
     "maps": [
         {
@@ -72,6 +73,15 @@
                     "name": "UpDirection",
                     "type": "Button",
                     "id": "815925c0-6464-4063-ba5a-97c56fd3bfe6",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "EquipSlot1",
+                    "type": "Button",
+                    "id": "a361f1d1-ea37-49aa-8a82-5dedbb43cf70",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -274,6 +284,17 @@
                     "processors": "",
                     "groups": ";Xbox Controller",
                     "action": "UpDirection",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "3088b1bd-3372-4f43-8a38-7022fbfac4f1",
+                    "path": "<Keyboard>/1",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "EquipSlot1",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

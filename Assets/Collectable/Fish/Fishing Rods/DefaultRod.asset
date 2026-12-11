@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 306bc8ca36a45204f8e90ff5c1039c77, type: 3}
+  m_Name: DefaultRod
+  m_EditorClassIdentifier: Assembly-CSharp::FishingRodData
+  rodID: 1
+  rodName: Default Rod
+  description: 'Normal Ass Fishing Rod
+
+'
+  rodSprite: {fileID: -6303264542521031199, guid: 5ce98897a0b269f4cadffe5b5a597e50, type: 3}
+  rodTipOffset: {x: 0.46875, y: 0.46875}
+  rodScale: 0
+  purchasePrice: 0
+  maxLineLength: 10
+  castSpeed: 10
+  castLift: 2
+  reeSpeed: 5
+  lineStrength: 10
+  lineStiffness: 100
+  lineDamping: 10
+  lineColor: {r: 1, g: 1, b: 1, a: 1}
+  luckMultiplier: 1
+  biteRateMultiplier: 1
+  shinyMultiplier: 1
+  catchDifficultyMultiplier: 1
